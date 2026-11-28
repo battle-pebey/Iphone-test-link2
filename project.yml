@@ -1,0 +1,35 @@
+name: PhoneLink
+options:
+  bundleIdPrefix: com.phonelink
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PhoneLink:
+    type: application
+    platform: iOS
+    sources: [PhoneLink]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.phonelink.app
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: PhoneLink
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSLocalNetworkUsageDescription: PhoneLink connects to PhoneLink running on your PC over your local network.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          NSAllowsArbitraryLoadsInWebContent: true
